@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+@font-face {
+    font-family: "fuente";
+    src: url('/fuentes/YoungMorin-Regular.ttf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cormorant Garamond", serif;
+
+    &:has(dialog:open) {
+        overflow: hidden;
+    }
+}
+
+
+
+header {
+    display: flex;
+    background-color: black;
+    color: white;
+    width: 100%;
+    align-items: center;
+    position: static;
+    top: 0;
+    padding: 5px 26px;
+
+    nav {
+        width: 100%;
+
+        ul {
+            display: flex;
+            justify-content: end;
+            gap: 16px;
+            list-style-type: none;
+
+            li {
+                a {
+                    color: white;
+                    text-decoration: none;
+                    padding: 4px 12px;
+                    border-radius: 4px;
+                    transition: all 120ms;
+
+                    &:hover {
+                        background-color: rgb(6, 228, 140);
+                    }
+                }
+            }
+        }
+    }
+}
+
+#portada {
+    width: 100%;
+    aspect-ratio: 16/4;
+    object-fit: cover;
+    object-position: 0% 10%;
+    background-color: gray;
+}
+
+dialog {
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+
+
+    &::backdrop {
+        background-color: rgba(0, 0, 0, 0.741);
+
+        backdrop-filter: blun(100px);
+    }
+
+}

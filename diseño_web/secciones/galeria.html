@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biografía de Juan Gabriel">
+    <meta name="autor" content="Enrique Nunez Urdiales">
+    <title>Mejores canciones</title>
+</head>
+
+<body>
+    <header>
+        <h1>JUAN GABRIEL</h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="../index.html">Inicio</a>
+                </li>
+                <li>
+                    <a">Galeria</a>
+                </li>
+                <li>
+                    <a>Mejores canciones</a>
+                </li>
+
+                <li>
+                    <button type="button" onclick="document.getElementById('miVentana').showModal()">Acerca de</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <aside>
+        <article>Redes sociales</article>
+        <a href="https://www.facebook.com/JuanGabrielPorLosSiglos" target="_blank"
+            rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.instagram.com/soyjuangabriel_/" target="_blank">
+            Instagram</a>
+        <article>Enlaces de interes</article>
+        <a href="https://www.youtube.com/channel/UCnLJnKKCxLRsAktAB9iMSeQ" target="_blank">
+            YouTube</a>
+        <a href="https://es.wikipedia.org/wiki/Juan_Gabriel" target="_blank">Wikipedia</a>
+
+    </aside>
+
+    <main>
+        <details>
+            <summary>Imagenes</summary>
+            <div>
+                <p>Esto es una recopilacion de imagenes de Juan Gabriel</p>
+                <figure>
+                    <img src="../img/galeria/imagen4.avif" alt="Imagen no disponible" width="200" height="200">
+                    <figcaption>imagen de Juan Gabriel</figcaption>
+                </figure>
+                <figure>
+                    <img src="../img/galeria/imagen6.jpg" alt="Imagen no disponible" width="200" height="200">
+                    <figcaption>imagen de Juan Gabriel</figcaption>
+                </figure>
+                <figure>
+                    <img src="../img/galeria/imagen6.webp" alt="Imagen no disponible" width="200" height="200">
+                    <figcaption>imagen de Juan Gabriel</figcaption>
+                    <figure>
+                        <img src="../img/galeria/imagen7.webp" alt="Imagen no disponible" width="200" height="200">
+                        <figcaption>imagen de Juan Gabriel</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../img/galeria/imagen8.webp" alt="Imagen no disponible" width="200" height="200">
+                        <figcaption>imagen de Juan Gabriel</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../img/galeria/imagen9.webp" alt="Imagen no disponible" width="200" height="200">
+                        <figcaption>imagen de Juan Gabriel</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../img/galeria/imagen10.webp" alt="Imagen no disponible" width="200" height="200">
+                        <figcaption>imagen de Juan Gabriel</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../img/galeria/imagen11.webp" alt="Imagen no disponible" width="200" height="200">
+                        <figcaption>imagen de Juan Gabriel</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="../img/galeria/imagen12.webp" alt="Imagen no disponible" width="200" height="200">
+                        <figcaption>imagen de Juan Gabriel</figcaption>
+                    </figure>
+            </div>
+            <summary>Videos</summary>
+            <div>
+                <p>Esto es una recopilacion de videos de Juan Gabriel</p>
+                <video controls="">
+                    <source type="video/mp4" src="../videos/Lizz_ra_video_no_watermark.mp4">
+                </video>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/gJY7g-cZtHc?si=wTgPcAeU9zbM9Y_Q"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </details>
+
+    </main>
+    <br>
+    <dialog id="miVentana">
+        <button type="button" onclick="document.getElementById('miVentana').close()">Cerrar</button>
+        🤩¡Bienvenidos a un espacio dedicado a la leyenda!🤩
+    </dialog>
+    <footer>
+        <form>
+            <fieldset>
+                <legend>
+                    Registrarme al buzon de noticias
+                </legend>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre">
+
+                <label for="nacimiento">Fecha de nacimiento:</label>
+                <input type="date" id="nacimiento">
+                <label for="mensaje">Mensaje</label>
+                <textarea placeholder="Motivo por el que quieres inscribirte al buzon...">
+
+                </textarea>
+                <label for="pais">Pais</label>
+                <select id="pais">
+                    <option value="Mexico">Mexico</option>
+                    <option value="Estados unidos">Estados unidos</option>
+                    <option value="Otros">Otros</option>
+                </select>
+                <label for="ocupacion">Ocupación:</label>
+                <input type="text" id="ocupacion" name="ocupacion" list="ocupaciones">
+
+                <datalist id="ocupaciones">
+                    <option value="Estudiante">Estudiante</option>
+                    <option value="Trabajador">Trabajador</option>
+                    <option value="Desempleado">Desempleado</option>
+                    <option value="Jubilado">Jubilado</option>
+                </datalist>
+                <button>Enviar</button>
+
+            </fieldset>
+        </form>
+        Derechos reservados 2026
+    </footer>
+
+</body>
+
+</html>
